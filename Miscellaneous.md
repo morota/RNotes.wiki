@@ -120,3 +120,70 @@ c <- outer(a, b, ">")
 b[rowSums(c)]
 [1]  4  9  9 15 15
 ```
+
+### Debugging
+
+```r
+browser()
+debug()
+trace()
+traceback()
+recover()
+options(error = recover)
+options(warn=2)
+```
+
+### Comment out multiple lines
+
+```r
+if (0){
+   code ...
+   code ...
++ }
+```
+
+### Check whether a value returned is integer(0)
+
+```r
+x <- 1:5
+which(x==6)
+integer(0)
+length(which(x==6)) == 0
+[1] TRUE
+```
+
+### Get size of an object
+
+```r
+object.size(sleep)
+1776 bytes
+```
+
+### Testing for floating point numbers
+
+```r
+isTRUE(all.equal(1/3, 0.333))
+[1] FALSE
+isTRUE(all.equal(1/3, 0.3333333))
+[1] FALSE
+isTRUE(all.equal(1/3, 0.33333333)
+[1] TRUE
+
+all.equal(1/3, 0.3)
+[1] "Mean relative difference: 0.1"
+all.equal(1/3, 0.33)
+[1] "Mean relative difference: 0.01"
+all.equal(1/3, 0.333)
+[1] "Mean relative difference: 0.001"
+```
+
+### Difference between & and && operators
+
+# & is elementwise comparison, && only evaluates the first elements 
+c(1,1,0,0) & c(0,1,0,1)
+[1] FALSE  TRUE FALSE FALSE
+c(1,1,0,0) && c(0,1,0,1)
+[1] FALSE
+```
+
+
