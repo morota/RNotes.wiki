@@ -285,7 +285,7 @@ capture.output(str(iris))
 [3] " $ Sepal.Width : num  3.5 3 3.2 3.1 3.6 3.9 3.4 3.4 2.9 3.1 ..."                          
 [4] " $ Petal.Length: num  1.4 1.4 1.3 1.5 1.4 1.7 1.4 1.5 1.4 1.5 ..."                        
 [5] " $ Petal.Width : num  0.2 0.2 0.2 0.2 0.2 0.4 0.3 0.2 0.2 0.1 ..."                        
-[6] " $ Species     : Factor w/ 3 levels \"setosa\",\"versicolor\",..: 1 1 1 1 1 1 1 1 1 1 ..."
+[6] " $ Species     : Factor w/ 3 levels "setosa","versicolor",..: 1 1 1 1 1 1 1 1 1 1 ..."
  
 capture.output(str(iris))[1]
 [1] "'data.frame':\t150 obs. of  5 variables:"
@@ -353,3 +353,137 @@ function (x, MARGIN, STATS, FUN = "-", check.margin = TRUE, ...)
 NULL
 ```
 
+### Rolling sum
+
+```r
+require(zoo)
+a <- c(1,5,3,7,8,4,2,5)
+a <- zoo(a)
+rollapply(a, 2, sum)
+ 1  2  3  4  5  6  7 
+ 6  8 10 15 12  6  7 
+rollapply(a, 3, sum)
+ 2  3  4  5  6  7 
+ 9 15 18 19 14 11 
+```
+
+### Find duplicated elements 
+
+```r
+x <- c(1,1,2,3,3,4)
+duplicated(x)
+[1] FALSE  TRUE FALSE FALSE  TRUE FALSE
+ave(x, x, FUN = length) > 1
+[1]  TRUE  TRUE FALSE  TRUE  TRUE FALSE
+x %in% x[duplicated(x)]
+[1]  TRUE  TRUE FALSE  TRUE  TRUE FALSE
+```
+
+### Split a string containing spaces
+
+```r
+output <- c("a     b   3 4 cc        5555")
+unlist(strsplit(output, split=" +"))
+[1] "a"    "b"    "3"    "4"    "cc"   "5555"
+```
+
+### Return the ordering index for a matrix
+
+```r
+M <- matrix(c(rnorm(16)), ncol=4)
+M
+         [,1]     [,2]     [,3]     [,4]
+[1,] -1.29592 -0.38361  0.14752 -0.69644
+[2,]  0.39755  0.38478 -0.30034 -0.27125
+[3,]  0.47507 -0.35334 -1.81646 -1.35324
+[4,] -0.27713 -0.43579  0.73404  0.67316
+
+arrayInd(order(M, decreasing=TRUE), dim(M))
+      [,1] [,2]
+ [1,]    4    3
+ [2,]    4    4
+ [3,]    3    1
+ [4,]    2    1
+ [5,]    2    2
+ [6,]    1    3
+ [7,]    2    4
+ [8,]    4    1
+ [9,]    2    3
+[10,]    3    2
+[11,]    1    2
+[12,]    4    2
+[13,]    1    4
+[14,]    1    1
+[15,]    3    4
+[16,]    3    3
+```
+
+### Find indices where 10 contiguous 1 occur
+
+```r
+x <- c(0,1,1,0,0,1,1,1,0,1,1,1,1,1,1)
+
+rle(x)
+Run Length Encoding
+  lengths: int [1:6] 1 2 2 3 1 6
+  values : num [1:6] 0 1 0 1 0 1
+
+filter(x, rep(1/5, 5), sides=1)
+Time Series:
+Start = 1 
+End = 15 
+Frequency = 1 
+ [1]  NA  NA  NA  NA 0.4 0.6 0.6 0.6 0.6 0.8 0.8 0.8 0.8 1.0 1.0
+
+which(filter(x, rep(1/5, 5), sides=1)==1)
+[1] 14 15
+```
+
+### For each `a[i]`, find the proportion of `a` < `b`
+
+```r
+n = 20
+a <- rnorm(n)
+b <- rnorm(n)
+findInterval(a, sort(b)) / n
+ [1] 0.70 0.55 0.30 0.30 0.85 0.00 0.50 0.00 0.90 0.55 0.65 0.70 0.90 0.05 0.25
+[16] 0.30 0.95 0.25 0.25 0.15
+```
+
+### Table function with `exclude` argument
+
+```r
+table(c(1,2,3,4,NA), exclude=2, useNA='ifany') 
+   1    3    4  
+   1    1    1    2
+
+table(as.factor(c(1,2,3,4,NA)), exclude=2, useNA='ifany') 
+   1    3    4  
+   1    1    1    1
+```
+
+### Send outputs to a file
+
+```r
+sink(file="myoutput.txt", type="output")
+YOUR CODE COMES HERE
+sink()
+```
+
+### Rank of a matrix
+
+```r
+X <- matrix(c(1,0,0,0,1,0,0,0,1,1,1,1), ncol=4)
+X
+     [,1] [,2] [,3] [,4]
+[1,]    1    0    0    1
+[2,]    0    1    0    1
+[3,]    0    0    1    1
+
+qr(X)$rank
+[1] 3
+
+require(Matrix)
+rankMatrix(X)[1]
+[1] 3
+```
