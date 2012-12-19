@@ -1,0 +1,35 @@
+These R packages might be useful for quantitative genetics analyses. 
+
+## Whole-genome prediction (Genomic selection)
+
+* [synbreed: Framework for the analysis of genomic prediction data using R](http://cran.r-project.org/web/packages/synbreed/index.html)
+* [rrBLUP: Ridge regression and other kernels for genomic selection](http://cran.r-project.org/web/packages/rrBLUP/index.html)
+
+## Mixed models 
+
+* [R-package: AnimalINLA](http://www.r-inla.org/related-projects/animalinla)
+
+## Genetic relationship matrix
+
+* [GeneticsPed: Pedigree and genetic relationship functions](http://bioconductor.org/packages/release/bioc/html/GeneticsPed.html)
+* [pedigree: Pedigree functions](http://cran.r-project.org/web/packages/pedigree/)
+* [kinship2: Pedigree functions](http://cran.r-project.org/web/packages/kinship2/index.html)
+
+## GWAS 
+
+* [GenABEL: genome-wide SNP association analysis](http://cran.r-project.org/web/packages/GenABEL/index.html)
+* [MultiPhen: MultiPhen, a package for the genetic association testing of multiple phenotypes](http://cran.r-project.org/web/packages/MultiPhen/index.html)
+
+## Linkage disequilibrium
+
+* [LDcorSV: LDcorSV](http://cran.r-project.org/web/packages/LDcorSV/index.html)
+* [genetics: Population Genetics](http://cran.r-project.org/web/packages/genetics/index.html)
+
+## Genome simulation 
+
+* [hypred: Simulation of genomic data in applied genetics](http://cran.r-project.org/web/packages/hypred/index.html)
+* [HaploSim: HaploSim](http://cran.r-project.org/web/packages/HaploSim/index.html)
+
+## Linkage analysis
+
+* [paramlink: Parametric linkage analysis in R](http://cran.r-project.org/web/packages/paramlink/)
