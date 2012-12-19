@@ -179,6 +179,7 @@ all.equal(1/3, 0.333)
 
 ### Difference between & and && operators
 
+```r
 # & is elementwise comparison, && only evaluates the first elements 
 c(1,1,0,0) & c(0,1,0,1)
 [1] FALSE  TRUE FALSE FALSE
@@ -186,4 +187,169 @@ c(1,1,0,0) && c(0,1,0,1)
 [1] FALSE
 ```
 
+### Update own functions
+
+```r
+hoge <- function(x , y){
+	     sum <- x  + y
+             multi <-  x*y 
+             out <-  list(sum = sum, multi=multi, call=sys.call() )
+             return(out)
+         } 
+fit <- hoge(x=2,y=3)
+fit
+$sum
+[1] 5
+
+$multi
+[1] 6
+
+$call
+hoge(x = 2, y = 3)
+
+# update 
+update(fit, y=4)
+$sum
+[1] 6
+
+$multi
+[1] 8
+
+$call
+hoge(x = 2, y = 4)
+```
+
+### Frequency table including zero frequencies
+
+```r
+x <- c(sample(c(1:10), 5, rep=TRUE))
+table(x)
+x
+2 3 7 9 
+1 2 1 1 
+
+table(factor(x, levels = 0:10))
+
+ 0  1  2  3  4  5  6  7  8  9 10 
+ 0  0  1  2  0  0  0  1  0  1  0 
+tabulate(x)
+[1] 0 1 2 0 0 0 1 0 1
+```
+
+### Extract p-values from aov objects
+
+```r
+utils::data(npk, package="MASS")
+x <- aov(yield ~ block + N * P + K, npk)
+summary(x)
+            Df Sum Sq Mean Sq F value Pr(>F)
+block        5    343    68.7    4.39 0.0130
+N            1    189   189.3   12.11 0.0037
+P            1      8     8.4    0.54 0.4756
+K            1     95    95.2    6.09 0.0271
+N:P          1     21    21.3    1.36 0.2628
+Residuals   14    219    15.6               
+summary(x)[[1]][[5]]
+[1] 0.0129536 0.0036837 0.4756370 0.0271138 0.2628406        NA
+```
+
+### Turn off scientific notation
+
+```r
+# ex 1
+options()$scipen
+[1] 0
+
+# ex 2
+x <- 10e-6
+x
+[1] 1e-05
+format(x, sci=FALSE)
+[1] "0.00001"
+```
+
+### Capture output
+
+```r
+str(iris)
+'data.frame':150 obs. of  5 variables:
+ $ Sepal.Length: num  5.1 4.9 4.7 4.6 5 5.4 4.6 5 4.4 4.9 ...
+ $ Sepal.Width : num  3.5 3 3.2 3.1 3.6 3.9 3.4 3.4 2.9 3.1 ...
+ $ Petal.Length: num  1.4 1.4 1.3 1.5 1.4 1.7 1.4 1.5 1.4 1.5 ...
+ $ Petal.Width : num  0.2 0.2 0.2 0.2 0.2 0.4 0.3 0.2 0.2 0.1 ...
+ $ Species     : Factor w/ 3 levels "setosa","versicolor",..: 1 1 1 1 1 1 1 1 1 1 ...
+
+capture.output(str(iris))
+[1] "'data.frame':\t150 obs. of  5 variables:"                                                 
+[2] " $ Sepal.Length: num  5.1 4.9 4.7 4.6 5 5.4 4.6 5 4.4 4.9 ..."                            
+[3] " $ Sepal.Width : num  3.5 3 3.2 3.1 3.6 3.9 3.4 3.4 2.9 3.1 ..."                          
+[4] " $ Petal.Length: num  1.4 1.4 1.3 1.5 1.4 1.7 1.4 1.5 1.4 1.5 ..."                        
+[5] " $ Petal.Width : num  0.2 0.2 0.2 0.2 0.2 0.4 0.3 0.2 0.2 0.1 ..."                        
+[6] " $ Species     : Factor w/ 3 levels \"setosa\",\"versicolor\",..: 1 1 1 1 1 1 1 1 1 1 ..."
+ 
+capture.output(str(iris))[1]
+[1] "'data.frame':\t150 obs. of  5 variables:"
+```
+
+### Root finding
+
+```r
+# unit root
+f <- function(x) 0.0016^2 - 0.001^2*x^2 - 0.002^2*(1-x)^2 -
++ 2*0.7*0.001*0.002*x*(1-x)
+uniroot(f, c(-1,1))
+$root
+[1] 0.32034
+
+$f.root
+[1] 2.1463e-11
+
+$iter
+[1] 7
+
+$estim.prec
+[1] 6.1035e-05
+
+# polynomial
+polyroot(c(1, 2, 1))
+[1] -1-0i -1+0i
+```
+
+### Find row indices in a matrix
+
+```r
+x <- data.frame(A=c(1, 2, 2), B=c(4, 5, 5))
+x
+  A B
+1 1 4
+2 2 5
+3 2 5
+r <- c(2,5)
+which(apply(t(x) == r, 2, all))
+[1] 2 3
+```
+
+### Pass an operator to a function
+
+```r
+hoge<- function(a, op, b) {
+	   op(a,b)
+        }
+# use back quotes to pass a operator
+hoge(1, `<`, 2)
+[1] TRUE
+hoge(2, `==`, 3)
+[1] FALSE
+```
+
+### Find arguements of a function
+
+```r
+names(formals(sweep))
+[1] "x"            "MARGIN"       "STATS"        "FUN"          "check.margin"
+[6] "..."         
+args(sweep)
+function (x, MARGIN, STATS, FUN = "-", check.margin = TRUE, ...) 
+NULL
+```
 
