@@ -52,3 +52,71 @@ b <- vector()
 c <- list()
 d <- vector(mode = "list")
 '''
+
+### Keyword search
+
+Find a function using a keyword. 
+
+```r
+??transpose
+apropos("time")
+ [1] ".difftime"              "[.difftime"             "*.difftime"            
+ [4] "/.difftime"             "as.data.frame.difftime" "as.difftime"           
+ [7] "as.double.difftime"     "difftime"               "format.difftime"       
+[10] "gc.time"                "is.numeric.difftime"    "ISOdatetime"           
+[13] "Math.difftime"          "mean.difftime"          "Ops.difftime"          
+[16] "print.difftime"         "print.proc_time"        "proc.time"             
+[19] "setSessionTimeLimit"    "setTimeLimit"           "strftime"              
+[22] "strptime"               "Summary.difftime"       "Sys.time"              
+[25] "Sys.timezone"           "system.time"            "time"                  
+[28] "timestamp"              "units.difftime"         "units<-.difftime"      
+[31] "unix.time"              "xtfrm.difftime"
+```
+
+### Remove variables
+
+```r
+# all = TRUE removes variables starting with '.' too.
+rm(list = ls( all = TRUE))
+
+# remove variables except some
+# keep only 'a' and 'b'
+ls()
+[1] "a" "b" "c" "d" "e" "f" "g"
+rm(list = setdiff(ls(), c('a', 'b')))
+ls()
+[1] "a" "b"
+```
+
+### Combine vectors in an alternating way
+
+```r
+x <- c(1, 3, 5, 7)
+y <- c(2, 4, 6, 8)
+c(rbind(x, y))
+[1] 1 2 3 4 5 6 7 8
+c(matrix(c(x, y), 2, byrow = T))
+[1] 1 2 3 4 5 6 7 8
+```
+
+### Testing for missing values
+
+```r
+x <- c(1,7,1,3,NA, 10)
+!all(complete.cases(x))
+[1] TRUE
+any(is.na(x))
+[1] TRUE
+```
+
+### Vector comparison
+
+Given two vectors `a` and `b`, for each element in `a`, find the max element in `b` which is smaller than it.
+
+```r
+a <- c(5, 10, 13, 19, 23)
+b <- c(1, 4, 7, 9, 15)
+c <- outer(a, b, ">") 
+b[rowSums(c)]
+[1]  4  9  9 15 15
+```
