@@ -16,7 +16,7 @@ For make `check-all` you may need to set
 setenv _R_CHECK_FORCE_SUGGESTS_ FALSE
 ```
 
-* Use R CMD INSTALL --with-keep.source or set environment variable R_KEEP_PKG_SOURCE=yes to keep sources.
+* Use `R CMD INSTALL --with-keep.source` or set environment variable `R_KEEP_PKG_SOURCE=yes` to keep sources.
 
 ### Submission to CRAN
 Try [Win-builder](http://win-builder.r-project.org/) for building and checking R source packages for Windows. 
