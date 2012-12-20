@@ -30,14 +30,6 @@ ncftp ftp://cran.r-project.org/incoming
 
 * Use LazyData in DESCRIPTION file instead of data(), to avoid "R CMD check returns NOTE about package data set as global variable"
 
-### Examples in .Rd files 
-If example codes fail, check out foo.Rcheck/foo-Ex.R by running:
-
-```shell
-R --vanilla < foo-Ex.R
-env LANGUAGE=en R --vanilla --encoding=latin1 < foo-Ex.R
-```
-
 ### .RD file
 
 After you modified a .Rd file, you can check the changed .Rd file before installing by
@@ -57,6 +49,14 @@ sapply(filenames, FUN=tools::checkRd)
 ```
 
 When you add new functions to existing packages, `source()` them, and generate *.Rd files using `prompt()`.
+
+### Examples in .Rd files 
+If example codes fail, check out foo.Rcheck/foo-Ex.R by running:
+
+```shell
+R --vanilla < foo-Ex.R
+env LANGUAGE=en R --vanilla --encoding=latin1 < foo-Ex.R
+```
 
 ### Bytecompile
 
