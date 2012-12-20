@@ -10,12 +10,6 @@ R CMD check --help
 R CMD INSTALL --help
 ```
 
-For make `check-all` you may need to set
-
-```shell
-setenv _R_CHECK_FORCE_SUGGESTS_ FALSE
-```
-
 * Use `R CMD INSTALL --with-keep.source` or set environment variable `R_KEEP_PKG_SOURCE=yes` to keep sources.
 
 ### Submission to CRAN
