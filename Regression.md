@@ -87,6 +87,14 @@ X <- as.matrix(data.frame(x0, x1,x2))
 fit2 <- glm.fit(X, cbind(as.numeric(r), as.numeric(n-r)),family=binomial())
 ```
 
+### lsfit
+
+```r
+y <- rnorm(10)
+x <- matrix(c(rnorm(30)), ncol=3)
+lsfit(x,y)
+```
+
 ### do.call() with lm()
 
 ```r
