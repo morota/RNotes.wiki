@@ -468,6 +468,8 @@ table(as.factor(c(1,2,3,4,NA)), exclude=2, useNA='ifany')
 sink(file="myoutput.txt", type="output")
 YOUR CODE COMES HERE
 sink()
+
+writeLines(as.character(body((glm.fit))), con = "glm.fit.R")
 ```
 
 ### Rank of a matrix
