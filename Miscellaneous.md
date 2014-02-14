@@ -2,8 +2,8 @@
 
 Say we want to maximaize the following one parameter optimazation problem. f(k) = \binom{12}{k} * theta^k * (1-theta)^{12-k}. 
 
-# binomial 
-```{r hoge}
+```
+# binomial
 k = 9:12
 binom <- function(theta){
 	     sum(choose(12,k)* theta^k * (1 - theta)^(12-k))
