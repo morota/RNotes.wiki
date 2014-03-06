@@ -8,6 +8,7 @@ These R packages might be useful for quantitative genetics analyses.
 ## Mixed models 
 
 * [R-package: AnimalINLA](http://www.r-inla.org/related-projects/animalinla)
+* [varComp: Variance component models](http://cran.r-project.org/web/packages/varComp/)
 
 ## Genetic relationship matrix
 
