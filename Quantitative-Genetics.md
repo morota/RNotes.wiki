@@ -1,6 +1,6 @@
 These R packages might be useful for quantitative genetics analyses. 
 
-## Whole-genome prediction (Genomic selection)
+## Whole-genome prediction (Genome-enabled selection)
 
 * [BGLR: Bayesian Generalized Linear Regression](http://cran.at.r-project.org/web/packages/BGLR/index.html)
 * [synbreed: Framework for the analysis of genomic prediction data using R](http://cran.r-project.org/web/packages/synbreed/index.html)
@@ -21,6 +21,10 @@ These R packages might be useful for quantitative genetics analyses.
 
 * [GenABEL: genome-wide SNP association analysis](http://cran.r-project.org/web/packages/GenABEL/index.html)
 * [MultiPhen: MultiPhen, a package for the genetic association testing of multiple phenotypes](http://cran.r-project.org/web/packages/MultiPhen/index.html)
+
+## GxG (GxE)
+
+[GEWIST](http://bioconductor.org/packages/release/bioc/html/GEWIST.html) ([paper](http://onlinelibrary.wiley.com/doi/10.1002/gepi.20624/abstract))
 
 ## Linkage disequilibrium
 
