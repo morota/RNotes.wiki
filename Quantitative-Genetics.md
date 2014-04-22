@@ -35,7 +35,11 @@ These R packages might be useful for quantitative genetics analyses.
 
 * [hypred: Simulation of genomic data in applied genetics](http://cran.r-project.org/web/packages/hypred/index.html)
 * [HaploSim: HaploSim](http://cran.r-project.org/web/packages/HaploSim/index.html)
+* [PopGenome](http://cran.r-project.org/web/packages/PopGenome/index.html)([paper](http://mbe.oxfordjournals.org/content/early/2014/04/16/molbev.msu136.abstract))
 
 ## Linkage analysis
 
 * [paramlink: Parametric linkage analysis in R](http://cran.r-project.org/web/packages/paramlink/)
+
+## Population genomics
+* [PopGenome](http://cran.r-project.org/web/packages/PopGenome/index.html)([paper](http://mbe.oxfordjournals.org/content/early/2014/04/16/molbev.msu136.abstract))
