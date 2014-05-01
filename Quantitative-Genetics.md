@@ -26,7 +26,7 @@ These R packages might be useful for quantitative genetics analyses.
 ## GxG (GxE)
 
 * [GEWIST](http://bioconductor.org/packages/release/bioc/html/GEWIST.html) ([paper](http://onlinelibrary.wiley.com/doi/10.1002/gepi.20624/abstract))
-* [epipen](http://cran.r-project.org/web/packages/epipen/)([paper](http://cran.r-project.org/web/packages/epipen/))
+* [epipen](http://cran.r-project.org/web/packages/epipen/) ([paper](http://cran.r-project.org/web/packages/epipen/))
 
 ## Linkage disequilibrium
 
