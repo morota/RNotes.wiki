@@ -1,5 +1,8 @@
 These R packages might be useful for quantitative genetics analyses. 
 
+## CRAN TASK View
+* [Statistical Genetics](http://cran.r-project.org/web/views/Genetics.html)
+
 ## Whole-genome prediction (Genome-enabled selection)
 
 * [BGLR: Bayesian Generalized Linear Regression](http://cran.at.r-project.org/web/packages/BGLR/index.html)
