@@ -8,6 +8,7 @@ These R packages might be useful for quantitative genetics analyses.
 * [BGLR: Bayesian Generalized Linear Regression](http://cran.at.r-project.org/web/packages/BGLR/index.html)
 * [synbreed: Framework for the analysis of genomic prediction data using R](http://cran.r-project.org/web/packages/synbreed/index.html)
 * [rrBLUP: Ridge regression and other kernels for genomic selection](http://cran.r-project.org/web/packages/rrBLUP/index.html)
+* [rrBlupMethod6: Re-parametrization of RR-BLUP to allow for a fixed residual variance](http://cran.r-project.org/web/packages/rrBlupMethod6/)
 
 ## Mixed models 
 
