@@ -27,6 +27,7 @@ These R packages might be useful for quantitative genetics analyses.
 * [MultiPhen: MultiPhen, a package for the genetic association testing of multiple phenotypes](http://cran.r-project.org/web/packages/MultiPhen/index.html)
 * [QCGWAS](http://cran.r-project.org/web/packages/QCGWAS/) ([paper](http://bioinformatics.oxfordjournals.org/content/30/8/1185.abstract.html))
 * [qqman: Q-Q and manhattan plots for GWAS data](http://cran.r-project.org/web/packages/qqman/)
+* [snpStats: SnpMatrix and XSnpMatrix classes and methods](http://www.bioconductor.org/packages/release/bioc/html/snpStats.html)
 
 ## PheWAS
 * [R PheWAS](http://phewas.mc.vanderbilt.edu/) ([paper](http://bioinformatics.oxfordjournals.org/content/early/2014/05/06/bioinformatics.btu197.short))
