@@ -28,6 +28,7 @@ These R packages might be useful for quantitative genetics analyses.
 * [QCGWAS](http://cran.r-project.org/web/packages/QCGWAS/) ([paper](http://bioinformatics.oxfordjournals.org/content/30/8/1185.abstract.html))
 * [qqman: Q-Q and manhattan plots for GWAS data](http://cran.r-project.org/web/packages/qqman/)
 * [snpStats: SnpMatrix and XSnpMatrix classes and methods](http://www.bioconductor.org/packages/release/bioc/html/snpStats.html)
+* [GWAtoolbox](http://cran.r-project.org/web/packages/GWAtoolbox/index.html)
 
 ## LD
 * [snpStats: SnpMatrix and XSnpMatrix classes and methods](http://www.bioconductor.org/packages/release/bioc/html/snpStats.html)
@@ -37,6 +38,7 @@ These R packages might be useful for quantitative genetics analyses.
 * [trio](http://www.bioconductor.org/packages/release/bioc/html/trio.html) 
 * [SNPassoc](http://cran.r-project.org/web/packages/SNPassoc/index.html) 
 * [BLueSNP]() ([paper](http://bioinformatics.oxfordjournals.org/content/29/1/135.abstract)) 
+* [postgwas](http://cran.r-project.org/web/packages/postgwas/index.html)
 
 ## PheWAS
 * [R PheWAS](http://phewas.mc.vanderbilt.edu/) ([paper](http://bioinformatics.oxfordjournals.org/content/early/2014/05/06/bioinformatics.btu197.short))
