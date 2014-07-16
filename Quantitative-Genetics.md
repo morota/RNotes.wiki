@@ -29,6 +29,15 @@ These R packages might be useful for quantitative genetics analyses.
 * [qqman: Q-Q and manhattan plots for GWAS data](http://cran.r-project.org/web/packages/qqman/)
 * [snpStats: SnpMatrix and XSnpMatrix classes and methods](http://www.bioconductor.org/packages/release/bioc/html/snpStats.html)
 
+## LD
+* [snpStats: SnpMatrix and XSnpMatrix classes and methods](http://www.bioconductor.org/packages/release/bioc/html/snpStats.html)
+* [GWASTools](http://www.bioconductor.org/packages/devel/bioc/html/GWASTools.html)
+* [FunciSNP](http://www.bioconductor.org/packages/release/bioc/html/FunciSNP.html)
+* [SNPRelate]() ([paper](http://bioinformatics.oxfordjournals.org/content/28/24/3326.short))
+* [trio](http://www.bioconductor.org/packages/release/bioc/html/trio.html) 
+* [SNPassoc](http://cran.r-project.org/web/packages/SNPassoc/index.html) 
+* [BLueSNP]() ([paper](http://bioinformatics.oxfordjournals.org/content/29/1/135.abstract)) (CRAN)
+
 ## PheWAS
 * [R PheWAS](http://phewas.mc.vanderbilt.edu/) ([paper](http://bioinformatics.oxfordjournals.org/content/early/2014/05/06/bioinformatics.btu197.short))
 
