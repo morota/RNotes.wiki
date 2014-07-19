@@ -21,6 +21,8 @@ These R packages might be useful for quantitative genetics analyses.
 * [pedigree: Pedigree functions](http://cran.r-project.org/web/packages/pedigree/)
 * [kinship2: Pedigree functions](http://cran.r-project.org/web/packages/kinship2/index.html)
 
+## Quality control
+* [snpQC](http://www-personal.une.edu.au/~cgondro2/snpQC.htm) ([paper](http://onlinelibrary.wiley.com/doi/10.1111/age.12198/abstract))
 ## GWAS 
 
 * [GenABEL: genome-wide SNP association analysis](http://cran.r-project.org/web/packages/GenABEL/index.html)
