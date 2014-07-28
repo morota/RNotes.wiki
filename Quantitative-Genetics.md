@@ -69,6 +69,7 @@ These R packages might be useful for quantitative genetics analyses.
 * [PopGenome](http://cran.r-project.org/web/packages/PopGenome/index.html) ([paper](http://mbe.oxfordjournals.org/content/early/2014/04/16/molbev.msu136.abstract))
 * [adegenet](http://cran.r-project.org/web/packages/adegenet/index.html) ([adegenet on the web](http://adegenet.r-forge.r-project.org/))
 * [pegas](http://cran.r-project.org/web/packages/pegas/index.html)
+* [hierfstat: Estimation and tests of hierarchical F-statistics](http://cran.r-project.org/web/packages/hierfstat/index.html)
 
 ## Selection
 * [selectiongain: A tool for calculation and optimization of the expected gain from multi-stage selection](http://cran.r-project.org/web/packages/selectiongain/index.html) ([paper](https://www.crops.org/publications/cs/abstracts/54/4/1413))
