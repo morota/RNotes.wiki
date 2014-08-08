@@ -73,3 +73,6 @@ These R packages might be useful for quantitative genetics analyses.
 
 ## Selection
 * [selectiongain: A tool for calculation and optimization of the expected gain from multi-stage selection](http://cran.r-project.org/web/packages/selectiongain/index.html) ([paper](https://www.crops.org/publications/cs/abstracts/54/4/1413))
+
+## Ecology
+* [phylin: Spatial interpolation of genetic data](http://cran.r-project.org/web/packages/phylin/index.html) ([paper](http://onlinelibrary.wiley.com/doi/10.1111/1755-0998.12312/abstract))
