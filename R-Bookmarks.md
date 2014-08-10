@@ -16,3 +16,4 @@ These are some R-specific search engines you can use when Googling "R" does not 
 * [Rseek.org R-project Search Engine](http://www.rseek.org/)
 * [Rsearch](http://search.r-project.org/)
 * [Search the R Statistical Language](http://www.dangoldstein.com/search_r.html)
+* [Rdocumentation](http://www.rdocumentation.org/)
