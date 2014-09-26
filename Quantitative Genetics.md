@@ -71,6 +71,7 @@ These R packages might be useful for quantitative genetics analyses.
 * [adegenet](http://cran.r-project.org/web/packages/adegenet/index.html) ([adegenet on the web](http://adegenet.r-forge.r-project.org/))
 * [pegas](http://cran.r-project.org/web/packages/pegas/index.html)
 * [hierfstat: Estimation and tests of hierarchical F-statistics](http://cran.r-project.org/web/packages/hierfstat/index.html)
+* [hsphase: Phasing, sire imputation, recombination events identification and pedigree reconstruction of half-sib families using SNP data](http://cran.r-project.org/web/packages/hsphase/index.html) ([paper](http://www.biomedcentral.com/1471-2105/15/172/abstract))
 
 ## Selection
 * [selectiongain: A tool for calculation and optimization of the expected gain from multi-stage selection](http://cran.r-project.org/web/packages/selectiongain/index.html) ([paper](https://www.crops.org/publications/cs/abstracts/54/4/1413))
