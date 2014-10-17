@@ -33,6 +33,7 @@ These R packages might be useful for quantitative genetics analyses.
 * [snpStats: SnpMatrix and XSnpMatrix classes and methods](http://www.bioconductor.org/packages/release/bioc/html/snpStats.html)
 * [GWAtoolbox](http://cran.r-project.org/web/packages/GWAtoolbox/index.html)
 * [repfdr: Replicability Analysis for Multiple Studies of High Dimension](http://cran.r-project.org/web/packages/repfdr/index.html) ([paper](http://bioinformatics.oxfordjournals.org/content/30/20/2962.abstract.html?etoc))
+* [lrgpr: Low Rank Gaussian Process Regression](http://lrgpr.r-forge.r-project.org/) ([paper](http://bioinformatics.oxfordjournals.org/content/30/21/3134.abstract))
 
 ## LD
 * [snpStats: SnpMatrix and XSnpMatrix classes and methods](http://www.bioconductor.org/packages/release/bioc/html/snpStats.html)
