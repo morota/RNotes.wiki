@@ -100,10 +100,10 @@ with(mtcars, plot(mpg,wt))
 ### Plot the area under a standard normal distributions
 
 ```r
-x <- seq(-4,4,0.1)
+x <- seq(-4, 4, 0.1)
 y <- dnorm(x)
-plot(x,dnorm(x),type="l", col="black", lwd=3)
-abline(v=-1,lwd=3,col="blue")
-abline(h=0,lwd=3,col="black")
+plot(x, dnorm(x), type="l", col="black", lwd=3)
+abline(v=-1, lwd=3, col="blue")
+abline(h=0, lwd=3, col="black")
 polygon(c(x[1:31],rev(x[1:31])), c(rep(0,31),rev(y[1:31])), col="lightblue")
 ```
