@@ -63,7 +63,7 @@ These R packages might be useful for quantitative genetics analyses.
 * [hypred: Simulation of genomic data in applied genetics](http://cran.r-project.org/web/packages/hypred/index.html)
 * [HaploSim: HaploSim](http://cran.r-project.org/web/packages/HaploSim/index.html)
 * [PopGenome](http://cran.r-project.org/web/packages/PopGenome/index.html) ([paper](http://mbe.oxfordjournals.org/content/early/2014/04/16/molbev.msu136.abstract))
-*[xbreed: Genomic Simulation of Purebred and Crossbred Populations](https://cran.r-project.org/web/packages/xbreed/index.html)
+* [xbreed: Genomic Simulation of Purebred and Crossbred Populations](https://cran.r-project.org/web/packages/xbreed/index.html)
 
 ## Linkage analysis
 
